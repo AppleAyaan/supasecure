@@ -1,0 +1,9 @@
+node_modules
+.next
+.env*
+.vercel
+PROMPT.md
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+.claude/
