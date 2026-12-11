@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  🏆 Top 3 at <a href="https://luma.com/supabase-builder-day-toronto">Supabase Builder Day, Toronto</a>
+  Top 3 🏆 at <a href="https://luma.com/supabase-builder-day-toronto">Supabase Builder Day, Toronto</a>
 </p>
 
 <p align="center">
