@@ -1,6 +1,9 @@
 <h1 align="center">SupaSecure</h1>
 
-<p align="center"><b>The row level security game.</b> Hack a broken Supabase app, then write the one rule that fixes it.</p>
+<p align="center">
+  <b>The row level security game</b><br />
+  Hack a broken Supabase app. Then fix it with one rule.
+</p>
 
 <p align="center">
   🏆 Top 3 at <a href="https://luma.com/supabase-builder-day-toronto">Supabase Builder Day, Toronto</a>
